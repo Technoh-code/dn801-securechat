@@ -1,0 +1,19 @@
+{
+  "users": {
+    "alice": {
+      "created": "2026-12-07T21:40:29Z",
+      "salt": "9554cb5ad8d3cac36a652ae8e6205c29",
+      "verifier": "89e0dd51d48af1c9511ada740756735eb803fe257b11d146e53b856b5561dba5"
+    },
+    "bob": {
+      "created": "2026-12-07T21:40:38Z",
+      "salt": "fdc92ecd4d59d5b3dc8be741a7ad4ada",
+      "verifier": "f8314b6ccac9e7bf7909a0656e02251a76195e7e01774d42c7dabc1eb0375f54"
+    },
+    "carol": {
+      "created": "2026-12-07T21:40:34Z",
+      "salt": "b5d864c468f67abf40a1ef8c926f09b0",
+      "verifier": "2ba6ac903d360e0bb43ffc7fd2426a7dadd146849709172a961572d184df7e42"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+C:\Users\hlomb\Documents\DN801_SecureChat>python server/server.py --host 127.0.0.1 --port 9009
+2026-12-08 06:19:34 [INFO] SCP/UDP 2.0 server listening on 127.0.0.1:9009
+2026-12-08 06:19:34 [INFO] AES-256-CTR + HMAC-SHA256; KEX: DH-2048 (RFC 3526)
+2026-12-08 06:19:49 [INFO] HELLO from 'alice' at 127.0.0.1:55766 (session b9f0a1af40b5fb6e)
+2026-12-08 06:19:49 [INFO] AUTH OK user='alice' from=127.0.0.1:55766 sid=b9f0a1af40b5fb6e fingerprint=5cdb:836e:818a:57f7
+2026-12-08 06:19:49 [INFO] user 'alice' joined (1 online)
+2026-12-08 06:19:49 [INFO] HELLO from 'bob' at 127.0.0.1:55767 (session 5039a7a4c87bc324)
+2026-12-08 06:19:49 [INFO] AUTH OK user='bob' from=127.0.0.1:55767 sid=5039a7a4c87bc324 fingerprint=7339:d202:2edb:398f
+2026-12-08 06:19:49 [INFO] user 'bob' joined (2 online)
+2026-12-08 06:19:57 [INFO] relayed 69 chars from 'alice' to 2 recipient(s)
+2026-12-08 06:19:57 [INFO] relayed 62 chars from 'bob' to 2 recipient(s)

@@ -1,0 +1,8 @@
+C:\Users\hlomb\Documents\DN801_SecureChat>python client/client.py --user bob
+[*] Connecting to 127.0.0.1:9009 ...
+[*] UDP socket ready
+[*] Welcome to SecuChat - messages are protected with AES-256.
+[*] You are connected as bob.
+> Hi Alice! Our Diffie-Hellman exchange produced identical keys.
+[06:19:57] alice: Hello Bob - this datagram crossed the network encrypted with AES-256.
+[06:19:57] bob: Hi Alice! Our Diffie-Hellman exchange produced identical keys.

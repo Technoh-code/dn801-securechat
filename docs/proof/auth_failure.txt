@@ -1,0 +1,9 @@
+C:\Users\hlomb\Documents\DN801_SecureChat>set SECURECHAT_PASSWORD=letmein-incorrect
+C:\Users\hlomb\Documents\DN801_SecureChat>python client/client.py --user carol --verbose
+[*] Connecting to 127.0.0.1:9009 ...
+[*] UDP socket ready
+[*] HELLO sent for user 'carol'
+[*] SERVER_HELLO received (DH group 14, 2048-bit)
+[*] CLIENT_KEY sent; shared secret derived with HKDF-SHA256
+[!] authentication failed: invalid username or password
+[*] Disconnected

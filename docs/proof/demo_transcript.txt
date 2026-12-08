@@ -1,0 +1,84 @@
+SecuChat automated demonstration
+================================
+Started: 2026-12-07 23:50:23
+Server: 127.0.0.1:49899
+Accounts: alice, bob, carol (password: demo-pass-2026)
+
+--- server terminal ---
+[23:50:15] 2026-12-07 23:50:15 [INFO] SCP/UDP 2.0 server listening on 127.0.0.1:49899
+[23:50:15] 2026-12-07 23:50:15 [INFO] AES-256-CTR + HMAC-SHA256; KEX: DH-2048 (RFC 3526)
+[23:50:15] 2026-12-07 23:50:15 [INFO] HELLO from 'alice' at 127.0.0.1:52568 (session e27394d1d81b647b)
+[23:50:15] 2026-12-07 23:50:15 [INFO] AUTH OK user='alice' from=127.0.0.1:52568 sid=e27394d1d81b647b fingerprint=9251:eb6e:0d95:c86b
+[23:50:15] 2026-12-07 23:50:15 [INFO] user 'alice' joined (1 online)
+[23:50:16] 2026-12-07 23:50:16 [INFO] HELLO from 'bob' at 127.0.0.1:52569 (session 0616e1fece27e6a6)
+[23:50:16] 2026-12-07 23:50:16 [INFO] AUTH OK user='bob' from=127.0.0.1:52569 sid=0616e1fece27e6a6 fingerprint=50b0:994d:f9b7:1dd9
+[23:50:16] 2026-12-07 23:50:16 [INFO] user 'bob' joined (2 online)
+[23:50:16] 2026-12-07 23:50:16 [INFO] HELLO from 'carol' at 127.0.0.1:52570 (session 853e0e721a7d38b3)
+[23:50:16] 2026-12-07 23:50:16 [INFO] AUTH OK user='carol' from=127.0.0.1:52570 sid=853e0e721a7d38b3 fingerprint=d3b4:dacb:ed39:27c0
+[23:50:16] 2026-12-07 23:50:16 [INFO] user 'carol' joined (3 online)
+[23:50:17] 2026-12-07 23:50:17 [INFO] relayed 58 chars from 'alice' to 3 recipient(s)
+[23:50:18] 2026-12-07 23:50:18 [INFO] relayed 49 chars from 'bob' to 3 recipient(s)
+[23:50:19] 2026-12-07 23:50:19 [INFO] relayed 34 chars from 'carol' to 3 recipient(s)
+[23:50:20] 2026-12-07 23:50:20 [INFO] relayed 53 chars from 'bob' to 3 recipient(s)
+[23:50:21] 2026-12-07 23:50:21 [INFO] relayed 60 chars from 'alice' to 3 recipient(s)
+[23:50:22] 2026-12-07 23:50:22 [INFO] user 'alice' disconnected: left normally (2 online)
+[23:50:22] 2026-12-07 23:50:22 [INFO] user 'bob' disconnected: left normally (1 online)
+[23:50:22] 2026-12-07 23:50:22 [INFO] user 'carol' disconnected: left normally (0 online)
+
+--- alice terminal ---
+[23:50:15] [*] Connecting to 127.0.0.1:49899 ...
+[23:50:15] [*] UDP socket ready
+[23:50:15] [*] HELLO sent for user 'alice'
+[23:50:15] [*] SERVER_HELLO received (DH group 14, 2048-bit)
+[23:50:15] [*] CLIENT_KEY sent; shared secret derived with HKDF-SHA256
+[23:50:15] [*] AUTH OK - server key fingerprint 9251:eb6e:0d95:c86b
+[23:50:15] [*] Secure channel ready: AES-256-CTR + HMAC-SHA256
+[23:50:15] [*] Welcome to SecuChat - messages are protected with AES-256.
+[23:50:15] [*] You are connected as alice.
+[23:50:16] [*] bob joined the chat
+[23:50:16] [*] carol joined the chat
+[23:50:17] alice> Hi everyone - this UDP datagram is encrypted with AES-256.
+[23:50:17] [23:50:17] alice: Hi everyone - this UDP datagram is encrypted with AES-256.
+[23:50:18] [23:50:18] bob: Hi Alice! The handshake succeeded on my side too.
+[23:50:19] [23:50:19] carol: Testing the group chat from carol.
+[23:50:20] alice> /users
+[23:50:20] [*] online (3): alice, bob, carol
+[23:50:20] [23:50:20] bob: Great - Diffie-Hellman gave us the same session keys.
+[23:50:21] alice> The server relays ciphertext; the wire never sees plaintext.
+[23:50:21] [23:50:21] alice: The server relays ciphertext; the wire never sees plaintext.
+[23:50:22] alice> /quit
+[23:50:22] [*] Disconnected
+
+--- bob terminal ---
+[23:50:16] [*] Connecting to 127.0.0.1:49899 ...
+[23:50:16] [*] UDP socket ready
+[23:50:16] [*] Welcome to SecuChat - messages are protected with AES-256.
+[23:50:16] [*] You are connected as bob.
+[23:50:16] [*] carol joined the chat
+[23:50:17] [23:50:17] alice: Hi everyone - this UDP datagram is encrypted with AES-256.
+[23:50:18] bob> Hi Alice! The handshake succeeded on my side too.
+[23:50:18] [23:50:18] bob: Hi Alice! The handshake succeeded on my side too.
+[23:50:19] [23:50:19] carol: Testing the group chat from carol.
+[23:50:20] bob> Great - Diffie-Hellman gave us the same session keys.
+[23:50:20] [23:50:20] bob: Great - Diffie-Hellman gave us the same session keys.
+[23:50:21] [23:50:21] alice: The server relays ciphertext; the wire never sees plaintext.
+[23:50:22] bob> /quit
+
+--- carol terminal ---
+[23:50:16] [*] Connecting to 127.0.0.1:49899 ...
+[23:50:16] [*] UDP socket ready
+[23:50:16] [*] HELLO sent for user 'carol'
+[23:50:16] [*] SERVER_HELLO received (DH group 14, 2048-bit)
+[23:50:16] [*] CLIENT_KEY sent; shared secret derived with HKDF-SHA256
+[23:50:16] [*] AUTH OK - server key fingerprint d3b4:dacb:ed39:27c0
+[23:50:16] [*] Secure channel ready: AES-256-CTR + HMAC-SHA256
+[23:50:16] [*] Welcome to SecuChat - messages are protected with AES-256.
+[23:50:16] [*] You are connected as carol.
+[23:50:17] [23:50:17] alice: Hi everyone - this UDP datagram is encrypted with AES-256.
+[23:50:18] [23:50:18] bob: Hi Alice! The handshake succeeded on my side too.
+[23:50:19] carol> Testing the group chat from carol.
+[23:50:19] [23:50:19] carol: Testing the group chat from carol.
+[23:50:20] [23:50:20] bob: Great - Diffie-Hellman gave us the same session keys.
+[23:50:21] [23:50:21] alice: The server relays ciphertext; the wire never sees plaintext.
+[23:50:22] carol> /quit
+[23:50:22] [*] Disconnected

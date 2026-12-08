@@ -1,0 +1,16 @@
+C:\Users\hlomb\Documents\DN801_SecureChat>python client/client.py --user alice --verbose
+[*] Connecting to 127.0.0.1:9009 ...
+[*] UDP socket ready
+[*] HELLO sent for user 'alice'
+[*] SERVER_HELLO received (DH group 14, 2048-bit)
+[*] CLIENT_KEY sent; shared secret derived with HKDF-SHA256
+[*] AUTH OK - server key fingerprint 5cdb:836e:818a:57f7
+[*] Secure channel ready: AES-256-CTR + HMAC-SHA256
+[*] Welcome to SecuChat - messages are protected with AES-256.
+[*] You are connected as alice.
+[*] bob joined the chat
+> Hello Bob - this datagram crossed the network encrypted with AES-256.
+[06:19:57] alice: Hello Bob - this datagram crossed the network encrypted with AES-256.
+[06:19:57] bob: Hi Alice! Our Diffie-Hellman exchange produced identical keys.
+> /users
+[*] online (2): alice, bob

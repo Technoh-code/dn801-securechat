@@ -1,0 +1,25 @@
+C:\Users\hlomb\Documents\DN801_SecureChat>python -m unittest discover -s tests -v
+test_ctr_round_trip_and_exact_length (test_protocol.AesTests) ... ok
+test_different_sequences_give_different_ciphertext (test_protocol.AesTests) ... ok
+test_fips197_aes256_vector (test_protocol.AesTests) ... ok
+test_rfc5869_case_1 (test_protocol.KdfTests) ... ok
+test_both_sides_agree (test_protocol.DiffieHellmanTests) ... ok
+test_rejects_degenerate_public_value (test_protocol.DiffieHellmanTests) ... ok
+test_build_parse_and_mac (test_protocol.PacketTests) ... ok
+test_tampering_is_detected (test_protocol.PacketTests) ... ok
+test_truncated_datagram_is_rejected (test_protocol.PacketTests) ... ok
+test_oversized_payload_is_rejected (test_protocol.PacketTests) ... ok
+test_client_and_server_seal_open (test_protocol.SessionCryptoTests) ... ok
+test_duplicate_and_out_of_order_packets_are_suppressed (test_reliability) ... ok
+test_unacknowledged_message_is_retransmitted_and_drops_session ... ok
+test_ack_stops_retransmission (test_reliability) ... ok
+test_duplicate_login_is_rejected (test_integration) ... ok
+test_message_is_broadcast_to_every_client (test_integration) ... ok
+test_successful_handshake_and_welcome (test_integration) ... ok
+test_users_command (test_integration) ... ok
+test_wrong_password_is_rejected (test_integration) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 2.102s
+
+OK
