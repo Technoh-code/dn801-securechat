@@ -1,7 +1,7 @@
 # Encrypted UDP Client–Server Application (Diffie–Hellman & AES)
 ### Honours Project (DN801), DUT — May 2026
 
-**Ayanda Prince Nxumalo — [REDACTED]**
+**Ayanda Prince Nxumalo
 
 **Topic 33 — Encryption**
 
